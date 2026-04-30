@@ -1,0 +1,370 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Dr Ng Wua Jzui & Dr Chloe Chow</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Lato', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        .fade-in {
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+
+        /* Music Pulse Animation */
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(153, 27, 27, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(153, 27, 27, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(153, 27, 27, 0); }
+        }
+        .music-pulse {
+            animation: pulse-gold 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#fffcfb] text-stone-800 antialiased overflow-x-hidden">
+
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.chosic.com/wp-content/uploads/2021/07/Rain-and-Flowers-Piano-Music.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- Floating Music Toggle -->
+    <button id="musicToggle" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-red-900 text-amber-200 rounded-full flex items-center justify-center shadow-2xl music-pulse transition-transform active:scale-90">
+        <i data-lucide="music" id="musicIcon"></i>
+    </button>
+
+
+    <!-- Hero Section -->
+    <section class="relative h-[90vh] flex items-center justify-center overflow-hidden bg-red-950">
+        <div class="absolute inset-0 opacity-70">
+            <img src="SDG_0096.jpg" alt="Wedding Couple" class="w-full h-full object-cover object-center scale-105" onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2000'">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-red-950 via-transparent to-black/30"></div>
+        
+        <div class="relative z-10 text-center text-white px-4 fade-in">
+            <div class="mb-4 inline-block border border-amber-400/50 p-1 rounded-full px-6 text-amber-200 tracking-[0.4em] text-[10px] uppercase bg-black/40 backdrop-blur-md">
+                Save the Date
+            </div>
+            <h1 class="text-4xl md:text-7xl font-bold mb-4 drop-shadow-2xl leading-tight">
+                Dr Ng Wua Jzui <span class="text-amber-400 block md:inline">&</span> Dr Chloe Chow
+            </h1>
+            <p class="text-lg md:text-2xl tracking-[0.3em] uppercase text-amber-100 mb-6 font-light">
+                September 12, 2026
+            </p>
+            <div class="text-5xl text-amber-400 font-bold mb-6 animate-pulse">囍</div>
+        </div>
+    </section>
+
+
+    <!-- Formal Request -->
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <div class="fade-in">
+            <p class="text-lg md:text-xl text-stone-500 uppercase tracking-[0.3em] mb-4 font-medium">
+                Dato Ng Koong sin and Datin Teh Yi shyan
+            </p>
+            <p class="text-stone-400 italic text-lg mb-8">
+                request the pleasure of your company at the marriage of their children
+            </p>
+            <h2 class="text-4xl md:text-6xl font-bold text-red-900 mb-12 tracking-tight">
+                Dr Ng Wua Jzui & Dr Chloe Chow
+            </h2>
+            <div class="w-24 h-px bg-amber-200 mx-auto"></div>
+        </div>
+    </section>
+
+
+    <!-- Photo Section -->
+    <section class="py-12 px-6 max-w-4xl mx-auto">
+        <div class="relative p-2 bg-white shadow-2xl rounded-lg transform -rotate-1 hover:rotate-0 transition-transform duration-500">
+            <img src="SDG_0096.jpg" alt="Couple Portrait" class="w-full h-auto rounded-md shadow-inner" onerror="this.src='https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1200'">
+            <div class="absolute -bottom-6 -right-6 hidden md:block">
+                <div class="bg-red-900 text-amber-200 p-4 rounded-full shadow-xl">
+                    <i data-lucide="heart" fill="currentColor"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Details & RSVP Grid -->
+    <section class="px-6 max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start mb-24 mt-16">
+        <div class="space-y-8">
+            <!-- Venue Card -->
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-amber-100 group hover:shadow-md transition-shadow">
+                <div class="flex gap-6 items-start">
+                    <div class="p-4 bg-red-50 rounded-2xl text-red-800 group-hover:bg-red-800 group-hover:text-white transition-colors duration-300">
+                        <i data-lucide="map-pin" size="32"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-sm uppercase tracking-[0.2em] text-red-900 mb-2">The Venue</h3>
+                        <p class="text-2xl text-stone-800 font-semibold mb-1 serif">AC Marriott Hotel, Kuantan</p>
+                        <p class="text-stone-500 leading-relaxed italic">
+                            Jalan Teluk sisek, 25000,<br>Kuantan, Pahang.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Time Card -->
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-amber-100 group hover:shadow-md transition-shadow">
+                <div class="flex gap-6 items-start">
+                    <div class="p-4 bg-red-50 rounded-2xl text-red-800 group-hover:bg-red-800 group-hover:text-white transition-colors duration-300">
+                        <i data-lucide="clock" size="32"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-sm uppercase tracking-[0.2em] text-red-900 mb-2">The Time</h3>
+                        <p class="text-xl text-stone-800 font-semibold italic">6:30 PM — Guest Arrival</p>
+                        <p class="text-xl text-stone-800 font-semibold italic">7:30 PM — Event Commencement</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Contact Card -->
+            <div class="bg-amber-50/50 p-8 rounded-3xl border border-amber-200">
+                <h3 class="font-bold text-sm uppercase tracking-[0.2em] text-amber-800 mb-6 flex items-center gap-2">
+                    <i data-lucide="phone" size="16"></i> Contact for RSVP
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <a href="tel:0179701688" class="flex flex-col p-5 bg-white rounded-2xl border border-amber-100 hover:border-red-300 hover:shadow-md transition-all duration-300 group">
+                        <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">Shyan</span>
+                        <span class="text-red-900 font-bold text-lg">017-9701688</span>
+                    </a>
+                    <a href="tel:0173241688" class="flex flex-col p-5 bg-white rounded-2xl border border-amber-100 hover:border-red-300 hover:shadow-md transition-all duration-300 group">
+                        <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">Wua Jzui</span>
+                        <span class="text-red-900 font-bold text-lg">017-3241688</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- RSVP Form -->
+        <div id="rsvp-container" class="relative p-1 bg-gradient-to-br from-amber-200 to-red-900 rounded-[2.5rem] shadow-2xl overflow-hidden lg:sticky lg:top-8">
+            <div class="bg-white rounded-[2.3rem] p-8 md:p-12 relative z-10">
+                <div id="rsvp-form-box">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-red-950 tracking-tight">RSVP Online</h2>
+                    <p class="text-stone-400 text-center mb-8 italic">Please kindly respond by August 12, 2026</p>
+                    
+                    <form id="rsvpForm" class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase text-stone-400 ml-1 tracking-[0.2em]">Guest Name</label>
+                            <input required type="text" id="guestName" placeholder="Enter your full name" class="w-full px-5 py-4 bg-stone-50 rounded-2xl border-none ring-1 ring-stone-200 focus:ring-2 focus:ring-red-800 outline-none transition-all shadow-sm">
+                        </div>
+                        
+                        <div class="space-y-2 relative">
+                            <label class="text-[10px] font-bold uppercase text-stone-400 ml-1 tracking-[0.2em]">Number of Pax</label>
+                            <select id="paxCount" class="w-full px-5 py-4 bg-stone-50 rounded-2xl border-none ring-1 ring-stone-200 focus:ring-2 focus:ring-red-800 outline-none cursor-pointer shadow-sm appearance-none">
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+                            </select>
+                        </div>
+
+
+                        <button type="submit" class="w-full bg-red-900 hover:bg-red-800 text-amber-100 font-bold py-5 rounded-2xl transition-all shadow-lg shadow-red-900/20 flex items-center justify-center gap-3 active:scale-[0.98]">
+                            Submit RSVP <i data-lucide="heart" size="18" fill="currentColor"></i>
+                        </button>
+                    </form>
+                </div>
+
+
+                <div id="rsvp-success" class="hidden text-center py-16 space-y-4">
+                    <div class="w-20 h-20 bg-green-50 text-green-600 rounded-full flex items-center justify-center mx-auto border border-green-100 shadow-sm">
+                        <i data-lucide="send" size="32"></i>
+                    </div>
+                    <h3 id="success-msg" class="text-2xl font-bold text-stone-800 italic serif">Thank You!</h3>
+                    <p class="text-stone-500 px-4">Your response has been received. We look forward to seeing you in Kuantan!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Itinerary Section -->
+    <section class="py-32 bg-red-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-red-800 rounded-full blur-[150px] opacity-20"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-amber-600 rounded-full blur-[150px] opacity-10"></div>
+        
+        <div class="max-w-3xl auto px-6 relative z-10">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-amber-400 mb-4 tracking-tight">The Celebration Schedule</h2>
+                <div class="h-1 w-20 bg-amber-400 mx-auto rounded-full"></div>
+            </div>
+
+
+            <div class="space-y-0" id="itinerary-list">
+                <!-- Itinerary Items -->
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="users" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">06:30 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Guest Arrival & Registration</h3>
+                    </div>
+                </div>
+
+
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="star" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">07:30 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Arrival of Bride & Groom</h3>
+                    </div>
+                </div>
+
+
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="utensils" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">08:00 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Dinner Served</h3>
+                    </div>
+                </div>
+
+
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="music-2" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">08:30 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Performances</h3>
+                    </div>
+                </div>
+
+
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="heart" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">09:00 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Cake Cutting & Grand Toast</h3>
+                    </div>
+                </div>
+
+
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-500/30 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 shadow-xl shadow-black/30"><i data-lucide="camera" size="20"></i></div>
+                        <div class="w-px h-full bg-amber-900/40"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-500 font-bold tracking-[0.2em] text-[10px] mb-2 uppercase opacity-80">09:30 PM</span>
+                        <h3 class="text-2xl font-light tracking-wide">Photography Session</h3>
+                    </div>
+                </div>
+
+
+                <!-- Happily Ever After -->
+                <div class="flex group">
+                    <div class="flex flex-col items-center mr-8 md:mr-12">
+                        <div class="w-px h-full bg-amber-900/40 group-last:h-12"></div>
+                        <div class="w-12 h-12 rounded-full border-2 border-amber-400 flex items-center justify-center bg-red-950 text-amber-400 shrink-0 animate-pulse ring-4 ring-amber-400/20"><i data-lucide="sparkles" size="20"></i></div>
+                        <div class="w-px h-0 bg-transparent"></div>
+                    </div>
+                    <div class="pb-16 pt-2">
+                        <span class="text-amber-300 font-bold italic tracking-[0.4em] text-[10px] mb-2 uppercase opacity-80">FOREVER</span>
+                        <h3 class="text-2xl font-medium tracking-wide text-amber-400">Happily Ever After</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="py-24 bg-white text-center border-t border-stone-100">
+        <div class="text-6xl text-red-900/5 mb-10 tracking-[0.5em] font-bold select-none">囍</div>
+        <p class="text-red-900 font-bold text-xl mb-4 tracking-widest uppercase serif">Dr Ng Wua Jzui & Dr Chloe Chow</p>
+        <div class="inline-block px-10 py-2 border-y border-amber-200 text-amber-600 tracking-[0.6em] font-medium text-[10px] uppercase">
+            #JZUIAICHLOE
+        </div>
+        <p class="mt-8 text-stone-300 text-[10px] uppercase tracking-[0.2em]">Kuantan • September 2026</p>
+    </footer>
+
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+
+        // Music Control
+        const music = document.getElementById('bgMusic');
+        const musicToggle = document.getElementById('musicToggle');
+        const musicIcon = document.getElementById('musicIcon');
+        let isPlaying = false;
+
+
+        musicToggle.addEventListener('click', () => {
+            if (isPlaying) {
+                music.pause();
+                musicIcon.setAttribute('data-lucide', 'music');
+                musicToggle.classList.remove('music-pulse');
+            } else {
+                music.play();
+                musicIcon.setAttribute('data-lucide', 'pause');
+                musicToggle.classList.add('music-pulse');
+            }
+            isPlaying = !isPlaying;
+            lucide.createIcons();
+        });
+
+
+        // RSVP Form Logic
+        const rsvpForm = document.getElementById('rsvpForm');
+        const formBox = document.getElementById('rsvp-form-box');
+        const successBox = document.getElementById('rsvp-success');
+        const successMsg = document.getElementById('success-msg');
+
+
+        rsvpForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('guestName').value;
+            const pax = document.getElementById('paxCount').value;
+            
+            successMsg.textContent = `Thank You, ${name}!`;
+            formBox.classList.add('hidden');
+            successBox.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
